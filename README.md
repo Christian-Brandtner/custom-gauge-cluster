@@ -1,0 +1,1 @@
+An attempt at a digital dash using a Raspberry Pi. Project has morphed into ESP32-based gauge cluster.
